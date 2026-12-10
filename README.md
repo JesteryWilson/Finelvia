@@ -16,9 +16,11 @@ Finelvia — приложение для личного финансового �
 
 ## Скачать
 
-Установщик Windows 1.5.1 подготовлен и пока не открыт для публичного скачивания. Выпуск хранится как черновик и не предлагается для загрузки. Планируемый адрес: https://github.com/JesteryWilson/Finelvia/releases/download/v1.5.1/Finelvia_1.5.1_x64-setup.exe
+Установщик Windows 1.5.1 доступен для скачивания: [Finelvia_1.5.1_x64-setup.exe](https://github.com/JesteryWilson/Finelvia/releases/download/v1.5.1/Finelvia_1.5.1_x64-setup.exe).
 
-SHA-256 установщика: 8bbc3a6f0a13ab9b7b0b784ca8cbaf7fa03ec0f735b425205fa0d3474f44606a.
+SHA-256: `8bbc3a6f0a13ab9b7b0b784ca8cbaf7fa03ec0f735b425205fa0d3474f44606a`. Страница выпуска: https://github.com/JesteryWilson/Finelvia/releases/tag/v1.5.1.
+
+Уже установленную Finelvia обновляйте поверх текущей версии, без удаления. Перед обновлением закройте приложение и сохраните копию `%APPDATA%\com.ourfinance.app\ourfinance.db`.
 
 Android-версия в этом репозитории не публикуется. Размещение в RuStore остаётся отдельным этапом.
 
