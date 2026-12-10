@@ -16,13 +16,15 @@ Finelvia — приложение для личного финансового �
 
 ## Скачать
 
-Установщик Windows 1.5.1 доступен для скачивания: [Finelvia_1.5.1_x64-setup.exe](https://github.com/JesteryWilson/Finelvia/releases/download/v1.5.1/Finelvia_1.5.1_x64-setup.exe).
+Windows 1.5.1: [Finelvia_1.5.1_x64-setup.exe](https://github.com/JesteryWilson/Finelvia/releases/download/v1.5.1/Finelvia_1.5.1_x64-setup.exe). SHA-256: `8bbc3a6f0a13ab9b7b0b784ca8cbaf7fa03ec0f735b425205fa0d3474f44606a`.
 
-SHA-256: `8bbc3a6f0a13ab9b7b0b784ca8cbaf7fa03ec0f735b425205fa0d3474f44606a`. Страница выпуска: https://github.com/JesteryWilson/Finelvia/releases/tag/v1.5.1.
+Android 1.5.1: [Finelvia_1.5.1_android.apk](https://github.com/JesteryWilson/Finelvia/releases/download/v1.5.1/Finelvia_1.5.1_android.apk). SHA-256: `8421ef409177ba323f13e86e713d9dc4fd1ec06fda6a55eeef3106ee8ef1a047`.
 
-Уже установленную Finelvia обновляйте поверх текущей версии, без удаления. Перед обновлением закройте приложение и сохраните копию `%APPDATA%\com.ourfinance.app\ourfinance.db`.
+Страница выпуска: https://github.com/JesteryWilson/Finelvia/releases/tag/v1.5.1.
 
-Android-версия в этом репозитории не публикуется. Размещение в RuStore остаётся отдельным этапом.
+Уже установленную Finelvia обновляйте поверх текущей версии, без удаления. Перед обновлением Windows закройте приложение и сохраните копию `%APPDATA%\com.ourfinance.app\ourfinance.db`. На Android устанавливайте новый APK поверх уже установленного приложения.
+
+Публикация в RuStore отложена.
 
 Приём оплаты и выдача лицензий Finelvia Pro не открыты.
 
