@@ -30,10 +30,11 @@ Android 1.5.1: [Finelvia_1.5.1_android.apk](https://github.com/JesteryWilson/Fin
 
 ## Документы
 
-- [Лицензионное соглашение, редакция 1.1](legal/EULA.md).
-- [Политика обработки персональных данных, редакция 0.4](legal/PRIVACY_POLICY.md).
+- [Лицензионное соглашение, редакция 1.2](legal/EULA.md).
 - [Условия приобретения Finelvia Pro, редакция 0.3](legal/PUBLIC_OFFER.md).
 - [Сторонние компоненты](licenses/README.md).
+
+Для сборок 1.5.1 — [лицензионное соглашение редакции 1.1](https://github.com/JesteryWilson/Finelvia/blob/50f77a137648a6da51f21260036770009d7243ea/legal/EULA.md).
 
 ## Официальный сайт и поддержка
 
